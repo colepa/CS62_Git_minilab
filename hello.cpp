@@ -10,6 +10,7 @@
 //mybranch branch changes (conflict test)
 
 //main branch changes 2 (conflict test)
+//mybranch conflict test 2
 
 using namespace std;
 
