@@ -5,7 +5,10 @@
 //git diff test 1
 //new branch changes!
 
+
 //main branch changes (conflict test)
+//mybranch branch changes (conflict test)
+
 using namespace std;
 
 int main () {
