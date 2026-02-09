@@ -7,6 +7,8 @@
 
 //mybranch branch changes (conflict test)
 
+//mybranch conflict test 2
+
 using namespace std;
 
 int main () {
