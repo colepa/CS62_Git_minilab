@@ -1,5 +1,5 @@
 #include "myclass.h"
-
+//git diff test 2
 MyClass::MyClass() {
 }
 

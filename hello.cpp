@@ -2,11 +2,12 @@
 #include "myclass.h"
 
 //test change
-
+//git diff test 1
 using namespace std;
 
 int main () {
   cout << "Hello World" << endl;
 
   MyClass a(5);
-  cout << a.get
+  cout << a.getX() << endl;
+}
